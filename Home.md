@@ -1,4 +1,4 @@
-Task Management Tool
+Task Management Tool<br/>
 Kanban board along with a simple todo list view for better task management built using react-redux and react-beautiful-dnd
 
 Functions Available ->
